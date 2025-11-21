@@ -1,0 +1,11 @@
+spring:
+  r2dbc:
+    url: r2dbc:h2:mem:///testdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+  h2:
+    console:
+      enabled: true
+server:
+  port: 8080
+jwt:
+  secret: verySecretKeyChangeMe
+  expiration: 3600000 # ms
